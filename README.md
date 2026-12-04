@@ -73,6 +73,7 @@ hi in this repo i'll be uploading my solutions to various dsa problems !!!
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/cyber-shreyash/dsa/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3675-minimum-operations-to-transform-string](https://github.com/cyber-shreyash/dsa/tree/master/3675-minimum-operations-to-transform-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/cyber-shreyash/dsa/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/cyber-shreyash/dsa/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -728,6 +729,7 @@ hi in this repo i'll be uploading my solutions to various dsa problems !!!
 | [2396-strictly-palindromic-number](https://github.com/cyber-shreyash/dsa/tree/master/2396-strictly-palindromic-number) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/cyber-shreyash/dsa/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/cyber-shreyash/dsa/tree/master/2491-divide-players-into-teams-of-equal-skill) |
+| [3884-first-matching-character-from-both-ends](https://github.com/cyber-shreyash/dsa/tree/master/3884-first-matching-character-from-both-ends) |
 ## Counting Sort
 |  |
 | ------- |
