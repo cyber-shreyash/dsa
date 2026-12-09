@@ -152,6 +152,7 @@ hi in this repo i'll be uploading my solutions to various dsa problems !!!
 | [0213-house-robber-ii](https://github.com/cyber-shreyash/dsa/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/cyber-shreyash/dsa/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/cyber-shreyash/dsa/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/cyber-shreyash/dsa/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/cyber-shreyash/dsa/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/cyber-shreyash/dsa/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/cyber-shreyash/dsa/tree/master/0322-coin-change) |
@@ -264,6 +265,7 @@ hi in this repo i'll be uploading my solutions to various dsa problems !!!
 | [0049-group-anagrams](https://github.com/cyber-shreyash/dsa/tree/master/0049-group-anagrams) |
 | [0140-word-break-ii](https://github.com/cyber-shreyash/dsa/tree/master/0140-word-break-ii) |
 | [0242-valid-anagram](https://github.com/cyber-shreyash/dsa/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/cyber-shreyash/dsa/tree/master/0268-missing-number) |
 | [0299-bulls-and-cows](https://github.com/cyber-shreyash/dsa/tree/master/0299-bulls-and-cows) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/cyber-shreyash/dsa/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0398-random-pick-index](https://github.com/cyber-shreyash/dsa/tree/master/0398-random-pick-index) |
@@ -350,6 +352,7 @@ hi in this repo i'll be uploading my solutions to various dsa problems !!!
 | [0189-rotate-array](https://github.com/cyber-shreyash/dsa/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/cyber-shreyash/dsa/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/cyber-shreyash/dsa/tree/master/0223-rectangle-area) |
+| [0268-missing-number](https://github.com/cyber-shreyash/dsa/tree/master/0268-missing-number) |
 | [0365-water-and-jug-problem](https://github.com/cyber-shreyash/dsa/tree/master/0365-water-and-jug-problem) |
 | [0390-elimination-game](https://github.com/cyber-shreyash/dsa/tree/master/0390-elimination-game) |
 | [0398-random-pick-index](https://github.com/cyber-shreyash/dsa/tree/master/0398-random-pick-index) |
@@ -486,6 +489,7 @@ hi in this repo i'll be uploading my solutions to various dsa problems !!!
 | [0049-group-anagrams](https://github.com/cyber-shreyash/dsa/tree/master/0049-group-anagrams) |
 | [0179-largest-number](https://github.com/cyber-shreyash/dsa/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/cyber-shreyash/dsa/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/cyber-shreyash/dsa/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/cyber-shreyash/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0539-minimum-time-difference](https://github.com/cyber-shreyash/dsa/tree/master/0539-minimum-time-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/cyber-shreyash/dsa/tree/master/0628-maximum-product-of-three-numbers) |
@@ -520,6 +524,7 @@ hi in this repo i'll be uploading my solutions to various dsa problems !!!
 |  |
 | ------- |
 | [0078-subsets](https://github.com/cyber-shreyash/dsa/tree/master/0078-subsets) |
+| [0268-missing-number](https://github.com/cyber-shreyash/dsa/tree/master/0268-missing-number) |
 | [1386-cinema-seat-allocation](https://github.com/cyber-shreyash/dsa/tree/master/1386-cinema-seat-allocation) |
 | [1558-minimum-numbers-of-function-calls-to-make-target-array](https://github.com/cyber-shreyash/dsa/tree/master/1558-minimum-numbers-of-function-calls-to-make-target-array) |
 | [2680-maximum-or](https://github.com/cyber-shreyash/dsa/tree/master/2680-maximum-or) |
@@ -671,6 +676,7 @@ hi in this repo i'll be uploading my solutions to various dsa problems !!!
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/cyber-shreyash/dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/cyber-shreyash/dsa/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/cyber-shreyash/dsa/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0268-missing-number](https://github.com/cyber-shreyash/dsa/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/cyber-shreyash/dsa/tree/master/0300-longest-increasing-subsequence) |
 | [0658-find-k-closest-elements](https://github.com/cyber-shreyash/dsa/tree/master/0658-find-k-closest-elements) |
 | [0700-search-in-a-binary-search-tree](https://github.com/cyber-shreyash/dsa/tree/master/0700-search-in-a-binary-search-tree) |
