@@ -5,7 +5,7 @@ public:
         vector<int> a;
         k=k%n;
         int r= n-k;
-        for (int i = 0; i < n - k; i++) {
+        for (int i = 0; i < r; i++) {
             a.push_back(nums[i]);
         }
         for (int i = 0; i < n-r; i++) {
